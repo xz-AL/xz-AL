@@ -1,7 +1,3 @@
-# About Me:
-Berfokus menjembatani rekayasa data teknis dan strategi bisnis operasional.<br><br>Saya mengolah data publik dan teks tak terstruktur menjadi visualisasi interaktif yang mengungkap celah pasar dan inefisiensi kompetitor.<br>​<br>- Spesialisasi: Data Cleaning, NLP (Analisis Sentimen), Dasbor Intelijen Kompetitor, Analisis Efisiensi Operasional F&B.<br><br>- ​Kolaborasi: Terbuka untuk diskusi teknis dan permintaan analisis data bisnis. 
-
-
 ## Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aldini-dziaul-haq-30030430b/) 
 
